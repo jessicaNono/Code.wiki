@@ -7,4 +7,5 @@
 
 * chown username:username/restricted/directory
 
+* chmod 755 /restricted/directory
 
