@@ -1,2 +1,5 @@
-Welcome to the Electric_Meter_Controler wiki!
-1. https://www.openhab.org/addons/bindings/iec6205621meter1/#binding-configuration
+# Welcome to the Code wiki!
+
+
+## Create an SSH user on Ubuntu who only has permission to access specific folders
+
