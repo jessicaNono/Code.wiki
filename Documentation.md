@@ -3,9 +3,10 @@
 
 ###  Create an SSH user on Ubuntu who only has permission to access specific folders
 
-* adduser --no-create-home username
+* adduser --home /restricted/directory username
 
-* chown username:username/restricted/directory
+* chown username:username /restricted/directory
 
-* chmod 755 /restricted/directory
+* chmod -R a=rX /restricted/directory (user can only read)
+
 
